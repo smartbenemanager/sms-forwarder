@@ -38,6 +38,8 @@
 
 앱을 설치하고 **사용할 기능을 켜면 필요한 권한과 설정 방법을 앱에서 안내합니다.** 아래 항목은 설정 중 필요한 경우에만 펼쳐서 확인하세요.
 
+기기별 Android 설치·권한 설정 방법은 Google에서 기종명과 해당 설정 이름을 함께 검색해 확인해 주세요.
+
 <details>
 <summary><strong>앱 설치 경고</strong> · 공식 APK 확인 후 '무시하고 설치'</summary>
 
@@ -133,7 +135,7 @@
 
 - **진단 정보 함께 보내기 (동의)**를 선택하면 기기 모델, 설정·권한 상태, 최근 7일 발송 건수를 확인하고 함께 보낼 수 있습니다.
 - 오류 화면을 첨부할 때는 전화번호·인증번호·쿠폰 바코드를 가려 주세요.
-- 설치 관련 문의는 [smartbene.manager@gmail.com](mailto:smartbene.manager@gmail.com)으로 보내 주세요.
+- 앱 기능에 관한 문의나 오류 제보는 [smartbene.manager@gmail.com](mailto:smartbene.manager@gmail.com)으로도 보내실 수 있습니다.
 
 ## 이용 안내
 
