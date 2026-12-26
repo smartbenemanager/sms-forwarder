@@ -27,8 +27,6 @@
   <a href="images/monthly-usage.png"><img src="images/monthly-usage.png" width="31%" alt="월말이 오기 전에 통화, 문자, 데이터를 확인하는 의무사용량 알림"></a>
 </p>
 
-이미지를 선택하면 크게 볼 수 있습니다. 기능을 설명하는 홍보 이미지입니다.
-
 ## 처음 사용하기
 
 1. 서브폰에 APK를 설치하고 앱을 엽니다.
