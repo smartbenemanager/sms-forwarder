@@ -6,9 +6,9 @@
 
 ## 📥 앱 다운로드
 
-**[문자 전달 알리미 최신 APK 다운로드](https://github.com/smartbenemanager/smartbenefit-releases/releases/tag/sms-forwarder-updates)**
+**[문자 전달 알리미 최신 APK 바로 다운로드](https://github.com/smartbenemanager/sms-forwarder/releases/latest/download/smsforwarder.apk)**
 
-연결된 릴리스의 **최신 설치 APK** 링크를 누르면 최신 버전을 받을 수 있습니다.
+[최신 버전 및 변경 내역 확인](https://github.com/smartbenemanager/sms-forwarder/releases/latest)
 
 - Android 4.1 이상 (문자 발송을 지원하는 기기)
 - 설치 파일 약 4.8MB
