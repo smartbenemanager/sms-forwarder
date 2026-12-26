@@ -133,7 +133,7 @@
 
 - **진단 정보 함께 보내기 (동의)**를 선택하면 기기 모델, 설정·권한 상태, 최근 7일 발송 건수를 확인하고 함께 보낼 수 있습니다.
 - 오류 화면을 첨부할 때는 전화번호·인증번호·쿠폰 바코드를 가려 주세요.
-- 설치 오류 등으로 앱을 열기 어려우면 기기 정보와 오류 상황을 적어 메일로 문의해 주세요. [smartbene.manager@gmail.com](mailto:smartbene.manager@gmail.com)
+- 설치 관련 문의는 [smartbene.manager@gmail.com](mailto:smartbene.manager@gmail.com)으로 보내 주세요.
 
 ## 이용 안내
 
